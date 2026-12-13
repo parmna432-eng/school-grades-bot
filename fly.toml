@@ -1,0 +1,5 @@
+app = "school-grades-bot"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile"

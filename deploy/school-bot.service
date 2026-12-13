@@ -1,0 +1,16 @@
+[Unit]
+Description=School Grades Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/school-grades-bot
+EnvironmentFile=/home/ubuntu/school-grades-bot/.env
+ExecStart=/home/ubuntu/school-grades-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
